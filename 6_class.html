@@ -203,6 +203,7 @@
     }
   }
 
+  // W porównaniu z książką całość jest tu dodatkowo zebrana w klasie Game.
   class Game {
     constructor() {
       this.paused = false;
@@ -244,7 +245,7 @@
         } else if (code === P2_DOWN_BUTTON) {
           this.p2.action = DOWN_ACTION;
         } else if (code === PAUSE_BUTTON) {
-          this.paused = !paused;
+          this.paused = !this.paused;
         }
       }.bind(this));
 
